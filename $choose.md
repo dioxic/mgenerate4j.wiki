@@ -12,5 +12,6 @@ Template:
 { "status": { "$choose": {"from": ["read", "unread", "deleted"], "weights": [2, 1, 1] } } }
 ```
 #### Output
-Returns `{"status": "read"}` with probability 1/2, and `{"status": "unread"}` and
-`{"status": "deleted"}` each with probability 1/4.
+Returns `{"status": "read"}` with probability 1/2,\
+`{"status": "unread"}` with probability 1/4 and,\
+`{"status": "deleted"}` with probability 1/4.
