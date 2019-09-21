@@ -10,4 +10,7 @@ Creates an array of values. Each element is evaluated separately.
 ```json
 {"countries": {"$array": {"of": {"$country": {"full": true}}, "number": 3}}}
 ```
-Creates an array of 3 countries, e.g. `{"countries":["Czech Republic","Ireland","Argentina"]}`
+
+```json
+{"countries":["Czech Republic","Ireland","Argentina"]}
+```
