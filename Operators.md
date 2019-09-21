@@ -12,7 +12,7 @@
 - [`$max`]($max): Returns the max value from an array of elements.
 - [`$min`]($min): Returns the min value from an array of elements.
 - [`$mod`]($mod): Returns the modulus of the input.
-- [`$objectid`]($objectId): Returns MongoDB ObjectID.
+- [`$objectId`]($objectId): Returns a new ObjectId.
 - [`$pick`]($pick): Returns an element from an array.
 - [`$pickset`]($pickSet): Returns a subset of an array.
 - [`$regex`]($regex): Returns a Regular Expression object.
