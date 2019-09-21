@@ -1,4 +1,4 @@
-## General
+### General
 
 - [`$avg`](#avg): Calculates the average of the input array elements.
 - [`$array`](#array): Creates an array of values.
@@ -18,7 +18,7 @@
 - [`$regex`](#regex): Returns a Regular Expression object.
 - [`$uuid`](#uuid): Generates a random UUID.
 
-## Time / Date
+### Time / Date
 
 - [`$dt`](#dt): Returns a random date, optionally in a given range.
 - [`$now`](#now): Returns the current date.
@@ -33,14 +33,14 @@
 - [`$ts`](#ts): Creates a random timestamp.
 - [`$year`](#year): Year of input date.
 
-## Geospatial
+### Geospatial
 
 - [`$coordinates`](#coordinates): Returns a pair of longitude/latitude coordinates.
 - [`$point`](#point): Returns a GeoJSON Point.
 - [`$linestring`](#linestring): Returns a GeoJSON LineString.
 - [`$polygon`](#polygon): Returns a GeoJSON Polygon.
 
-## Internet
+### Internet
 
 - [`$domain`](#domain): Returns a random www domain name.
 - [`$email`](#email): Returns a random email address.
