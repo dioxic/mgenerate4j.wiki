@@ -1,6 +1,6 @@
 Creates a random boolean value.
 
-**Aliases:** $bool, $boolean
+**Aliases:** `$bool`, `$boolean`
 
 ### Example
 Template:
