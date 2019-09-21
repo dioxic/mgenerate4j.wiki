@@ -12,7 +12,7 @@ Returns a BSON [Decimal128](https://github.com/mongodb/specifications/blob/maste
 
 #### Template
 ```json
-{ "price": { "$numberDecimal": { "fixed": 3 } } }
+{ "price": { "$decimal": { "fixed": 3 } } }
 ```
 #### Output
 ```json
