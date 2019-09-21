@@ -1,8 +1,6 @@
 Takes an array and a number `element` and returns the `element`-th value of
 the array. `element` is zero-based (`0` returns the first element).
 
-**Aliases:** `$floating`, `$float`, `$double`, `$mgNumberDouble`
-
 ### Options
 
 - `array` (required) Array of values or operators to choose from.
