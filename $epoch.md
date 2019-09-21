@@ -12,7 +12,7 @@ Returns the year from the input date.
 {
     "nowEpoch": "$epoch",
     "someDate": "$dt",
-    "epoch": {
+    "someEpoch": {
         "$epoch": {
             "date": "${someDate}",
             "unit": "SECONDS"
@@ -22,5 +22,5 @@ Returns the year from the input date.
 ```
 #### Output
 ```json
-{ "nowEpoch": 1569089885601, "someDate": { "$date": "1997-02-25T18:30:36.731Z" }, "epoch": 1569089885 }
+{ "nowEpoch": 1569089885601, "someDate": { "$date": "1997-02-25T18:30:36.731Z" }, "someEpoch": 1569089885 }
 ```
