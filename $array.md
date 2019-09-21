@@ -1,10 +1,10 @@
-Creates an array of values. Each new element is evaluated separately.
+Creates an array of values. Each element is evaluated separately.
 
 #### Options
 
 | Argument | Optionality | Type | Default | Description |
 | -------- | -------- | -------- | -------- |-------- |
-| of | required | Any | N/A | Defines an element of the array. Operators are evaluated separately for each element. |
+| of | required | Any | N/A | Defines an element of the array.|
 | number | optional | Integer | 5 | Number of elements. |
 
 - `of` (required) Defines an element of the array. Operators are evaluated separately for each element.
