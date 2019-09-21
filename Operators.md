@@ -2,7 +2,7 @@
 
 - [`$avg`]($avg): Calculates the average of the input array elements.
 - [`$array`]($array): Creates an array of values.
-- [`$bool`]($bool): Creates a random boolean value.
+- [`$boolean`]($boolean): Creates a random boolean value.
 - [`$concat`]($concat): Merges multiple arrays into a single array.
 - [`$choose`]($choose): Chooses one element from an array of possible choices.
 - [`$distinct`]($distinct): Returns the distinct set of the input array.
