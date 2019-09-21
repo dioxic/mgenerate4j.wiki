@@ -10,7 +10,7 @@ Returns a GeoJSON formatted [LineString](https://geojson.org/geojson-spec.html#l
 
 #### Template
 ```json
-{ "line": { "$linestring": { "locs": 3 } } }
+{ "line": { "$lineString": { "locs": 3 } } }
 ```
 #### Output
 ```json
