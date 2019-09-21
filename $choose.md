@@ -11,6 +11,6 @@ Template:
 ```json
 { "status": { "$choose": {"from": ["read", "unread", "deleted"], "weights": [2, 1, 1] } } }
 ```
-Output:
+#### Output
 Returns `{"status": "read"}` with probability 1/2, and `{"status": "unread"}` and
 `{"status": "deleted"}` each with probability 1/4.
