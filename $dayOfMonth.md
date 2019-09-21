@@ -10,13 +10,13 @@ Returns the day of the month from the input date.
 ```json
 {
     "someDate": "$dt",
-    "dayofmonth": { "$dayofmonth": "${someDate}" }
+    "dayOfMonth": { "$dayOfMonth": "${someDate}" }
 }
 ```
 #### Output
 ```json
 {
     "someDate": { "$date": "2016-06-28T15:28:54.721Z" } ,
-    "dayofmonth": 28
+    "dayOfMonth": 28
 }
 ```
