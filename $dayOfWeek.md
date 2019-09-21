@@ -1,4 +1,4 @@
-Returns the day of the month from the input date.
+Returns the day of the week from the input date.
 
 ### Options
 
