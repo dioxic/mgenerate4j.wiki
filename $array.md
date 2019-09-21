@@ -1,11 +1,11 @@
 Creates an array of values. Each element is evaluated separately.
 
-#### Options
+### Options
 
 - `of` (required) Defines an element of the array. Operators are evaluated separately for each element.
 - `number` (optional) Number of elements. Default `5`.
 
-#### Example
+### Example
 Template:
 ```json
 { "countries": { "$array": {"of": "$country"}, "number": 3 } }
