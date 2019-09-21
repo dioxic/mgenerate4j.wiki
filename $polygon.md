@@ -4,7 +4,7 @@ Returns a GeoJSON formatted [Polygon](https://geojson.org/geojson-spec.html#poly
 
 - `longBounds` (optional) Array of longitude bounds. Default `[-180, 180]`.
 - `latBounds` (optional) Array of latitude bounds. Default `[-90, 90]`.
-- `corners` (optional) Number of corners in a polygon. Default `3`. The last point in the `coordinates` array closes the polygon and does not count towards the number of corners.
+- `corners` (optional) Number of corners in a polygon. Default `3`. The last point in the coordinates array closes the polygon and does not count towards the number of corners.
 
 ### Example
 
