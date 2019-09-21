@@ -1,5 +1,7 @@
 Returns a random BSON Timestamp.
 
+**Aliases:** `$ts`, `$mgTimestamp`
+
 ### Options
 
 - `t` (optional) Seconds since epoch. Default random.
