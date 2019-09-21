@@ -8,9 +8,9 @@ Returns the distinct set of the input array.
 
 #### Template
 ```json
-{ distinct: { "$distinct": ["badger", "badger", "halibut"] } }
+{ "distinct": { "$distinct": ["badger", "badger", "halibut"] } }
 ```
 #### Output
 ```json
-{ distinct: ["badger", "halibut"] }
+{ "distinct": ["badger", "halibut"] }
 ```
