@@ -4,7 +4,7 @@ Optionally chooses with probability proportional to a provided `weights` array.
 ### Options
 
 - `from` (required) Array of values or operators to choose from.
-- `weights` (optional) Array of weightings (must be the same size as the `from` array).
+- `weights` (optional) Array of weightings (must be the same length as `from`).
 
 ### Example
 
