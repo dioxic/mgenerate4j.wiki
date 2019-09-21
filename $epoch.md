@@ -10,6 +10,7 @@ Returns the year from the input date.
 #### Template
 ```json
 {
+    "nowEpoch": "$epoch",
     "someDate": "$dt",
     "epoch": {
         "$epoch": {
@@ -21,5 +22,5 @@ Returns the year from the input date.
 ```
 #### Output
 ```json
-{ "someDate": { "$date": "2016-04-01T15:06:49.393Z" }, "epoch": 1569089818 }
+{ "nowEpoch": 1569089885601, "someDate": { "$date": "1997-02-25T18:30:36.731Z" }, "epoch": 1569089885 }
 ```
