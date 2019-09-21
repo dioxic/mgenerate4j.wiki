@@ -10,7 +10,7 @@ Takes an array and a number `quantity` and returns a new n-element array contain
 
 #### Template
 ```json
-{ "color": { "$pickset": { "array": ["green", "red", "blue"], "quantity": 2 } } }
+{ "color": { "$pickSet": { "array": ["green", "red", "blue"], "quantity": 2 } } }
 ```
 #### Output
 ```json
