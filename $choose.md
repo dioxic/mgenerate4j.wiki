@@ -7,11 +7,11 @@ Optionally chooses with probability proportional to a provided `weights` array.
 - `weights` (optional) Array of weightings (must be the same size as the `from` array).
 
 ### Example
-Template:
+#### Template
 ```json
 { "status": { "$choose": {"from": ["read", "unread", "deleted"], "weights": [2, 1, 1] } } }
 ```
 #### Output
 Returns `{"status": "read"}` with probability 1/2,\
-`{"status": "unread"}` with probability 1/4 and,\
+`{"status": "unread"}` with probability 1/4,\
 `{"status": "deleted"}` with probability 1/4.
