@@ -1,7 +1,5 @@
 Returns a random BSON ObjectId.
 
-**Aliases:** `$objectId`, `$objectid`
-
 ### Example
 
 #### Template
