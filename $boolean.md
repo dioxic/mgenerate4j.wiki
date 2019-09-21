@@ -3,11 +3,11 @@ Creates a random boolean value.
 **Aliases:** `$bool`, `$boolean`
 
 ### Example
-Template:
+#### Template
 ```json
 { "value": "$bool" }
 ```
-Output:
+#### Output
 ```json
 { "value": true }
 ```
