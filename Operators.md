@@ -1,5 +1,3 @@
-# Operators
-
 ## General
 
 - [`$avg`](#avg): Calculates the average of the input array elements.
