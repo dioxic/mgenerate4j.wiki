@@ -5,10 +5,9 @@ Creates an array of values. Each element is evaluated separately.
 - `of` (required) Defines an element of the array. Operators are evaluated separately for each element.
 - `number` (optional) Number of elements. Default `0`.
 
-> **Example**
->
-> ```
-> {"countries": {"$array": {"of": {"$country": {"full": true}}, "number": 3}}}
-> ```
->
-> Creates an array of 3 countries, e.g. `{"countries":["Czech Republic","Ireland","Argentina"]}`
+#### Example
+
+```json
+{"countries": {"$array": {"of": {"$country": {"full": true}}, "number": 3}}}
+```
+Creates an array of 3 countries, e.g. `{"countries":["Czech Republic","Ireland","Argentina"]}`
