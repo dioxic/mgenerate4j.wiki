@@ -6,9 +6,9 @@ Optionally chooses with probability proportional to a provided `weights` array.
 - `from` (required) Array of values or operators to choose from.
 - `weights` (optional) Array of weightings (must be the same size as the `from` array).
 
-### Example
+---
 
-***
+### Example
 
 #### Template
 ```json
