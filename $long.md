@@ -11,7 +11,7 @@ Returns a random BSON Long (64-bit) number.
 
 #### Template
 ```json
-{ "price": { "$Long": { "min": 10000 } } }
+{ "price": { "$long": { "min": 10000 } } }
 ```
 #### Output
 ```json
