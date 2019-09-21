@@ -1,7 +1,7 @@
 ### General
 
 - [`$avg`](#avg): Calculates the average of the input array elements.
-- [`$array`](#array): Creates an array of values.
+- [`$array`]($array): Creates an array of values.
 - [`$bool`](#bool): Creates a random boolean value.
 - [`$concat`](#array): Merges multiple arrays into a single array.
 - [`$choose`](#choose): Chooses one element from an array of possible choices.
