@@ -12,10 +12,10 @@ Increments the `input` value by the `step` argument.
 #### Template
 ```json
 {
-    "number": "$number",
-    "numberPlus2": {
+    "n": "$number",
+    "nPlus2": {
         "$inc": {
-            "input": "${number}",
+            "input": "${n}",
             "step": 2
         }
     }
@@ -24,7 +24,7 @@ Increments the `input` value by the `step` argument.
 #### Output
 ```json
 {
-    "number": 100,
-    "numberPlus2": 102
+    "n": 100,
+    "nPlus2": 102
 }
 ```
