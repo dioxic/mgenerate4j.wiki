@@ -3,7 +3,7 @@
 - [`$avg`]($avg): Calculates the average of the input array elements.
 - [`$array`]($array): Creates an array of values.
 - [`$bool`]($bool): Creates a random boolean value.
-- [`$concat`]($array): Merges multiple arrays into a single array.
+- [`$concat`]($concat): Merges multiple arrays into a single array.
 - [`$choose`]($choose): Chooses one element from an array of possible choices.
 - [`$distinct`]($distinct): Returns the distinct set of the input array.
 - [`$hash`]($hash): Returns the hash of the input.
@@ -12,9 +12,9 @@
 - [`$max`]($max): Returns the max value from an array of elements.
 - [`$min`]($min): Returns the min value from an array of elements.
 - [`$mod`]($mod): Returns the modulus of the input.
-- [`$objectid`]($objectid): Returns MongoDB ObjectID.
+- [`$objectid`]($objectId): Returns MongoDB ObjectID.
 - [`$pick`]($pick): Returns an element from an array.
-- [`$pickset`]($pickset): Returns a subset of an array.
+- [`$pickset`]($pickSet): Returns a subset of an array.
 - [`$regex`]($regex): Returns a Regular Expression object.
 - [`$uuid`]($uuid): Generates a random UUID.
 
@@ -37,7 +37,7 @@
 
 - [`$coordinates`]($coordinates): Returns a pair of longitude/latitude coordinates.
 - [`$point`]($point): Returns a GeoJSON Point.
-- [`$linestring`]($linestring): Returns a GeoJSON LineString.
+- [`$lineString`]($lineString): Returns a GeoJSON LineString.
 - [`$polygon`]($polygon): Returns a GeoJSON Polygon.
 
 ### Internet
