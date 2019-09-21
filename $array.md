@@ -2,10 +2,10 @@ Creates an array of values. Each new element is evaluated separately.
 
 #### Options
 
-| Argument | Required | Description |
-| -------- | -------- | -------- |
-| of | true | sdfsf |
-| number | false | sdfsf |
+| Argument | Optionality | Type | Default | Description |
+| -------- | -------- | -------- | -------- |-------- |
+| of | required | Any | N/A | Defines an element of the array. Operators are evaluated separately for each element. |
+| number | optional | Integer | 5 | Number of elements. |
 
 - `of` (required) Defines an element of the array. Operators are evaluated separately for each element.
 - `number` (optional) Number of elements. Default `0`.
