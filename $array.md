@@ -8,9 +8,9 @@ Creates an array of values. Each element is evaluated separately.
 #### Example
 
 ```json
-{"countries": {"$array": {"of": {"$country": {"full": true}}, "number": 3}}}
+{ "countries": { "$array": {"of": "$country"}, "number": 3 } }
 ```
 
 ```json
-{"countries":["Czech Republic","Ireland","Argentina"]}
+{ "countries": ["Czech Republic", "Ireland", "Argentina"] }
 ```
