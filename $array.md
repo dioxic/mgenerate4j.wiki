@@ -6,11 +6,11 @@ Creates an array of values. Each element is evaluated separately.
 - `number` (optional) Number of elements. Default `5`.
 
 ### Example
-Template:
+#### Template
 ```json
 { "countries": { "$array": {"of": "$country"}, "number": 3 } }
 ```
-Output:
+#### Output
 ```json
 { "countries": ["Czech Republic", "Ireland", "Argentina"] }
 ```
