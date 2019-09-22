@@ -13,10 +13,24 @@
 - [`$min`]($min): Returns the min value from an array of elements.
 - [`$mod`]($mod): Returns the modulus of the input.
 - [`$objectId`]($objectId): Returns a new ObjectId.
+- [`$optional`]($optional): A wrapper to optionally include/exclude the value.
 - [`$pick`]($pick): Returns an element from an array.
 - [`$pickset`]($pickSet): Returns a subset of an array.
 - [`$regex`]($regex): Returns a Regular Expression object.
 - [`$uuid`]($uuid): Generates a random UUID.
+
+### Sequence
+
+- [`$dateSequence`]($dateSequence): Returns a sequence of dates.
+- [`$intSequence`]($intSequence): Returns a sequence of 32-bit integers.
+- [`$longSequence`]($longSequence): Returns a sequence of 64-bit integers.
+
+### Numeric
+
+- [`$floating`]($floating): Returns a random floating point.
+- [`$decimal`]($decimal): Returns a random Decimal 128.
+- [`$int`]($int): Returns a random 32-bit integer.
+- [`$long`]($long): Returns a random 64-bit integer.
 
 ### Time / Date
 
@@ -32,6 +46,14 @@
 - [`$second`]($second): Second of input date.
 - [`$ts`]($ts): Creates a random timestamp.
 - [`$year`]($year): Year of input date.
+
+### Text
+
+- [`$character`]($character): Returns a random character from a pool of characters.
+- [`$paragraph`]($paragraph): Returns a random paragraph.
+- [`$sentence`]($sentence): Returns a random sentence.
+- [`$string`]($string): Returns a string of a defined length.
+- [`$word`]($word): Returns a random word.
 
 ### Geospatial
 
@@ -49,3 +71,26 @@
 - [`$macAdress`]($macAdress): Generates a random MAC address.
 - [`$url`]($url): Generates a random URL.
 - [`$username`]($username): Generates a random username.
+
+### Location
+
+- [`$city`]($city): Generates a random city.
+- [`$country`]($country): Generates a random country.
+- [`$phone`]($phone): Generates a random phone number.
+- [`$postal`]($postal): Generates a random post code.
+- [`$state`]($state): Generates a random state.
+- [`$street`]($street): Generates a random street.
+- [`$zip`]($zip): Generates a random zip code.
+
+### Person
+
+- [`$age`]($age): Generates a random age.
+- [`$birthday`]($birthday): Generates a random birthday.
+- [`$first`]($first): Generates a random first name.
+- [`$gender`]($gender): Generates a random gender.
+- [`$last`]($last): Generates a random last name.
+- [`$maritalStatus`]($maritalStatus): Generates a random marital status.
+- [`$name`]($name): Generates a name.
+- [`$prefix`]($prefix): Generates a random salutation.
+- [`$ssn`]($ssn): Generates a random social security number.
+- [`$suffix`]($suffix): Generates a random title (e.g. esq.).
