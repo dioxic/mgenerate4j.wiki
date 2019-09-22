@@ -2,7 +2,7 @@ Takes an array and a number `quantity` and returns a new n-element array contain
 
 ### Options
 
-- `array` (required) Array of values or operators to choose from.
+- `from` (required) Array of values or operators to choose from.
 - `quantity` (optional) The size of the output array. Default `1`.
 - `weights` (optional) Array of weightings (must be the same length as `array`).
 
@@ -10,7 +10,7 @@ Takes an array and a number `quantity` and returns a new n-element array contain
 
 #### Template
 ```json
-{ "color": { "$pickSet": { "array": ["green", "red", "blue"], "quantity": 2 } } }
+{ "color": { "$pickSet": { "from": ["green", "red", "blue"], "quantity": 2 } } }
 ```
 #### Output
 ```json
