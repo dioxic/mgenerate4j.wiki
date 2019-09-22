@@ -78,6 +78,8 @@ The basic syntax for document placeholders is `${ <document key> }`
 { "name": "Scotty", "repeatName": "Scotty" }
 ```
 
+***
+
 Dot-notation is supported so we can reference embedded fields.
 
 ##### Template
@@ -94,12 +96,7 @@ Or reference array elements (arrays are zero-indexed).
 ##### Template
 ```json
 {
-    "names": {
-        "$array": {
-            "of": "$first",
-            "number": 5
-        }
-    },
+    "names": ["Shaina", "Callie", "Maximilian", "Mackenzie", "Bob"]
     "element0": "${names.0}",
     "element2": "${names.2}"
 }
@@ -107,7 +104,7 @@ Or reference array elements (arrays are zero-indexed).
 ##### Output
 ```json
 {
-    "names": ["Shaina", "Callie", "Maximilian", "Mackenzie", "Anjali"],
+    "names": ["Shaina", "Callie", "Maximilian", "Mackenzie", "Bob"],
     "element0": "Shaina",
     "element2": "Maximilian"
 }
