@@ -7,7 +7,7 @@ The following templates are equivalent:
 {name: "$name"}
 ```
 
-### Operators
+## Operators
 
 Operators are functions which generate particular data. They are denoted by a `$` prefix and can be used in
 various formats. Operators can have input arguments that allow modification of their output. Sometimes these are
@@ -21,13 +21,13 @@ mandatory, sometimes default values exist.
 
 #### Short object format
 
-```json
+```
 { "key": { "$operator": <primary or required option> } }
 ```
 
 #### Full object format
 
-```json
+```
 { "key": { "$operator": { <additional options> } } }
 ```
 
