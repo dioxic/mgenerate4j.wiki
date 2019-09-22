@@ -41,7 +41,16 @@ of the `$array` operator to generate variable-length arrays.
 
 ##### Template
 ```json
-{ "ip_addresses": { "$array": { "of": "$ip", "number": { "$integer": { "min": 0, "max": 5 } } } } }
+{
+    "ip_addresses": {
+        "$array": {
+            "of": "$ip",
+            "number": {
+                "$integer": { "min": 0, "max": 5 }
+            }
+        }
+    }
+}
 ```
 ##### Output
 ```json
