@@ -34,16 +34,16 @@ Where arguments are marked as `primary` or `required`, the short object format c
 ### Combining Operators
 
 Operators can be combined, where the result of one operator is passed in as
-an option to another operator.
-
-#### Example
+an option to another operator.  
+  
 Here we pass in a random number between 0 and 5 to the `number` option
 of the `$array` operator to generate variable-length arrays.
 
+##### Template
 ```json
 { "ip_addresses": { "$array": { "of": "$ip", "number": { "$integer": { "min": 0, "max": 5 } } } } }
 ```
-
+##### Output
 ```json
 { "ip_addresses": ["166.182.72.83","127.94.56.191","236.79.131.157","94.66.121.242"] }
 { "ip_addresses": ["48.227.145.186","160.173.45.84","24.86.124.235"] }
