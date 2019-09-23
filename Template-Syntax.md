@@ -91,12 +91,14 @@ Dot-notation is supported so we can reference embedded fields.
 {"person": {"name": "John", "age": 26}, "repeatName": "John"}
 ```
 
+***
+
 Or reference array elements (arrays are zero-indexed).
 
 ##### Template
 ```json
 {
-    "names": ["Shaina", "Callie", "Maximilian", "Mackenzie", "Bob"]
+    "names": ["Shaina", "Callie", "Maximilian", "Mackenzie", "Bob"],
     "element0": "${names.0}",
     "element2": "${names.2}"
 }
@@ -107,5 +109,55 @@ Or reference array elements (arrays are zero-indexed).
     "names": ["Shaina", "Callie", "Maximilian", "Mackenzie", "Bob"],
     "element0": "Shaina",
     "element2": "Maximilian"
+}
+```
+
+***
+If the placeholder refers to a field which exists more than once, an array will be returned.
+##### Template
+```json
+{
+    "people": [
+        { "name": "Shaina" },
+        { "name": "Callie" },
+        { "name": "Maximilian" }
+    ],
+    "names": "${people.name}"
+}
+```
+##### Output
+```json
+{
+    "people": [
+        { "name": "Shaina" },
+        { "name": "Callie" },
+        { "name": "Maximilian" }
+    ],
+    "names": ["Shaina", "Callie", "Maximilian"]
+}
+```
+
+***
+This will even work with n-depth nesting.
+##### Template
+```json
+{
+    "people": [
+        { "name": "Shaina" },
+        { "name": "Callie" },
+        { "name": "Maximilian" }
+    ],
+    "names": "${people.name}"
+}
+```
+##### Output
+```json
+{
+    "people": [
+        { "name": "Shaina" },
+        { "name": "Callie" },
+        { "name": "Maximilian" }
+    ],
+    "names": ["Shaina", "Callie", "Maximilian"]
 }
 ```
