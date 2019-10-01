@@ -45,3 +45,35 @@ public class Main {
 ```json
 { "greeting": "hello world!", "greeting2": "hello world!" }
 ```
+
+## Adding Arguments
+
+If you want to pass arguments into your operator you can annotation either a class-level variable or method with the `@OperatorProperty` annotation. These will need to be either package-protected or public.
+
+If the property is required for your operator, set the required attribute on the annotation.
+
+##### Operator Class
+
+```java
+@Operator
+public class Greet extends AbstractOperator<String> {
+
+    @OperatorProperty(required = true)
+    String customGreeting;
+
+    @Override
+    public String resolveInternal() {
+      return customGreeting;
+    }
+}
+```
+
+##### Template
+```json
+{ "greeting": { "$greet": "hello!" } }
+```
+
+##### Output
+```json
+{ "greeting": "hello" }
+```
