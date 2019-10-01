@@ -10,7 +10,7 @@ You then add the builder to the `OperatorFactory` by either giving it the builde
 
 By default, the operator name will be the same as the class name but this can be modified by specifying the value attribute on the `@Operator` annotation.
 
-### Basic Example
+## Basic Implementation
 ##### Operator Class
 
 ```java
