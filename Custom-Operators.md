@@ -77,3 +77,47 @@ public class Greet extends AbstractOperator<String> {
 ```json
 { "greeting": "hello!" }
 ```
+***
+We can pass another operator into our `customGreeting` property and this will work fine, however, in this mode, the input operator will be hydrated only once. So, every document generated will have the same value.
+
+##### Template
+```json
+{ "greeting": { "$greet": "hello #{address.city}!" } }
+```
+
+##### Output
+```json
+{ "greeting": "hello London!" }
+{ "greeting": "hello London!" }
+{ "greeting": "hello London!" }
+```
+***
+If we want the input operator to be resolved separately for every generated document then we need the input variable to be a `Resolvable` type and resolve it in our `resolveInternal` method.
+
+##### Operator Class
+
+```java
+@Operator
+public class Greet extends AbstractOperator<String> {
+
+    @OperatorProperty(required = true)
+    Resolvable<String> customGreeting;
+
+    @Override
+    public String resolveInternal() {
+      return customGreeting.resolve();
+    }
+}
+```
+
+##### Template
+```json
+{ "greeting": { "$greet": "hello #{address.city}!" } }
+```
+
+##### Output
+```json
+{ "greeting": "hello London!" }
+{ "greeting": "hello New York!" }
+{ "greeting": "hello Madrid!" }
+```
