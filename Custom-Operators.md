@@ -8,11 +8,13 @@ The annotation processor will automatically create a builder class for your oper
 
 You then add the builder to the `OperatorFactory` by either giving it the builder class or it's package signature.
 
+By default, the operator name will be the same as the class name but this can be modified by specifying the value attribute on the `@Operator` annotation.
+
 ### Basic Example
 ##### Operator Class
 
 ```java
-@Operator
+@Operator({"hello", "greeting"})
 public class Hello extends AbstractOperator<String> {
 
     @Override
@@ -36,10 +38,10 @@ public class Main {
 
 ##### Template
 ```json
-{ "greeting": "$hello" }
+{ "greeting": "$hello", "greeting2": "$greeting" }
 ```
 
 ##### Output
 ```json
-{ "greeting": "hello world" }
+{ "greeting": "hello world!", "greeting2": "hello world!" }
 ```
