@@ -6,6 +6,7 @@ You can create your own operators with ease.
 4. Implement the abstract method `resolveInternal()`
 
 ### Basic Example
+##### Operator Class
 
 ```java
 @Operator
@@ -16,4 +17,13 @@ public class Hello extends AbstractOperator<String> {
       return "hello world!"
     }
 }
+```
+##### Template
+```json
+{ "greeting": "$hello" }
+```
+
+##### Output
+```json
+{ "greeting": "hello world" }
 ```
