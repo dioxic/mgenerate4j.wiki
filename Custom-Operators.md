@@ -144,7 +144,7 @@ public class Greet extends AbstractOperator<String> {
 
     @Override
     public String resolveInternal() {
-      return part1.resolve() + " " + part2.resolve();
+      return part1 + " " + part2.resolve();
     }
 }
 ```
