@@ -1,3 +1,5 @@
+This is a full list of all the out-of-the-box operators. If you want to create your own operator, check out the [Custom Operators](customer-operators) page.
+
 ### General
 
 - [`$avg`]($avg): Calculates the average of the input array elements.
