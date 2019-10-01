@@ -4,6 +4,7 @@ You can create your own operators with ease.
 2. Create a new class that extends the `AbstractOperator` class
 3. Annotate the class with the `@Operator` property
 4. Implement the abstract method `resolveInternal()`
+5. Add the operator package to the Operator factory
 
 ### Basic Example
 ##### Operator Class
@@ -18,6 +19,16 @@ public class Hello extends AbstractOperator<String> {
     }
 }
 ```
+##### Main Class
+```java
+public class Main {
+    static {
+        // add operators
+        OperatorFactory.addBuilders("com.example");
+    }
+}
+```
+
 ##### Template
 ```json
 { "greeting": "$hello" }
