@@ -124,7 +124,7 @@ public class Greet extends AbstractOperator<String> {
 
 ### Default Values
 
-We can set defaults for our operator properties. If we are using `Resolvable` types then we need to wrap the values first.
+We can set defaults for our operator properties. If we are using `Resolvable` types then we need to wrap the values using the `Wrapper` helper.
 
 ##### Operator Class
 
