@@ -75,5 +75,5 @@ public class Greet extends AbstractOperator<String> {
 
 ##### Output
 ```json
-{ "greeting": "hello" }
+{ "greeting": "hello!" }
 ```
