@@ -121,3 +121,46 @@ public class Greet extends AbstractOperator<String> {
 { "greeting": "hello New York!" }
 { "greeting": "hello Madrid!" }
 ```
+
+### Default Values
+
+We can set defaults for our operator properties. If we are using `Resolvable` types then we need to wrap the values first.
+
+##### Operator Class
+
+```java
+@Operator
+public class Greet extends AbstractOperator<String> {
+
+    @OperatorProperty
+    String part1 = "hello";
+
+    private Resolvable<String> part2 = Wrapper.wrap("Paris");
+
+    @OperatorProperty
+    void setPart2(String part2) {
+      this.part2 = part2;
+    }
+
+    @Override
+    public String resolveInternal() {
+      return part1.resolve() + " " + part2.resolve();
+    }
+}
+```
+##### Template
+```json
+{
+    "greeting": {
+        "$greet": {
+            "part2": "$city"
+        }
+    }
+}
+```
+
+##### Output
+```json
+{ "greeting": "hello London!" }
+{ "greeting": "hello Madrid!" }
+```
