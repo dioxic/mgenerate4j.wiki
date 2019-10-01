@@ -1,10 +1,12 @@
 You can create your own operators with ease.
 
-1. Import mgenerate4j into your project
-2. Create a new class that extends the `AbstractOperator` class
-3. Annotate the class with the `@Operator` property
-4. Implement the abstract method `resolveInternal()`
-5. Add the operator package to the Operator factory
+Operator classes must:
+* implement the `Resolvable` interface or extend the `AbstractOperator` class
+* be annotated with `@Operator`
+
+The annotation processor will automatically create a builder class for your operator at compile-time in the same package.
+
+You then add the builder to the `OperatorFactory` by either giving it the builder class or it's package signature.
 
 ### Basic Example
 ##### Operator Class
@@ -23,8 +25,11 @@ public class Hello extends AbstractOperator<String> {
 ```java
 public class Main {
     static {
-        // add operators
-        OperatorFactory.addBuilders("com.example");
+        // add single operator builder
+        OperatorFactory.addBuilder(HelloBuilder.class);
+
+        // add all operator builders under this package signature
+        OperatorFactory.addBuilder("com.example");
     }
 }
 ```
