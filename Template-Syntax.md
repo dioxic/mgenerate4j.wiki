@@ -63,19 +63,19 @@ of the `$array` operator to generate variable-length arrays.
 
 ## Placeholders
 
-There are two types of placeholder; document placeholders and faker placeholders. Document placeholders are used when we want to refer to an value in the generated document. Faker placeholders are used when there is a faker key that we want to use which is not directly exposed by an operator.
+There are two types of placeholder; document placeholders and faker placeholders. Document placeholders are used when we want to refer to an value in the generated document. Faker placeholders are used when we want to refer to a faker key that is not directly exposed by an operator or when we want to combine multiple faker keys together.
 
 ### Document Placeholders
 
-The basic syntax for document placeholders is `${ <document key> }`
+The syntax for document placeholders is `${ <document key> }`
 
 ##### Template
 ```json
-{ "name": "$first", "repeatName": "${name}" }
+{ "firstName": "$first", "lastName": "$last", "fullName": "${firstName} ${lastName}" }
 ```
 ##### Output
 ```json
-{ "name": "Scotty", "repeatName": "Scotty" }
+{"firstName": "Jacques", "lastName": "Strap", "fullName": "Jacques Strap"}
 ```
 
 ***
@@ -114,6 +114,7 @@ Or reference array elements (arrays are zero-indexed).
 
 ***
 If the placeholder refers to a field which exists more than once, an array will be returned.
+
 ##### Template
 ```json
 {
@@ -138,26 +139,68 @@ If the placeholder refers to a field which exists more than once, an array will 
 ```
 
 ***
-This will even work with n-depth nesting.
+N-depth nesting with mixed array and document references will also work.
 ##### Template
 ```json
 {
     "people": [
-        { "name": "Shaina" },
-        { "name": "Callie" },
+        { "name": "Shaina", "addresses": [ { "city": "$city" }, { "city": "$city" } ] },
+        { "name": "Callie", "addresses": { "city": "$city" } },
         { "name": "Maximilian" }
     ],
-    "names": "${people.name}"
+    "cities": "${people.addresses.city}"
 }
 ```
 ##### Output
 ```json
 {
     "people": [
-        { "name": "Shaina" },
-        { "name": "Callie" },
+        { "name": "Shaina", "addresses": [ { "city": "London" }, { "city": "Cardiff" } ] },
+        { "name": "Callie", "addresses": { "city": "New York" } },
         { "name": "Maximilian" }
     ],
-    "names": ["Shaina", "Callie", "Maximilian"]
+    "cities": ["London", "Cardiff", "New York"]
 }
+```
+
+***
+And, of course, document placeholders can be passed to an operator.
+##### Template
+```json
+{
+    "scores": [
+        { "type": "homework", "score": 54 },
+        { "type": "exam", "score": 99 },
+        { "type": "coursework", "score": 13 }
+    ],
+    "topScore": {
+        "$max": "${scores.score}"
+    }
+}
+```
+##### Output
+```json
+{
+    "scores": [
+        { "type": "homework", "score": 54 },
+        { "type": "exam", "score": 99 },
+        { "type": "coursework", "score": 13 }
+    ],
+    "topScore": 99
+}
+```
+
+### Faker Placeholders
+
+The syntax for document placeholders is `#{ <faker key> }`.
+
+Faker keys can be found in the [faker library resources](https://github.com/dioxic/faker4j/tree/master/src/main/resources/locale).
+
+##### Template
+```json
+{ "email": "#{name.first_name}.#{name.last_name}@github.com" }
+```
+##### Output
+```json
+{"email": "Seymour.Butz@github.com"}
 ```
