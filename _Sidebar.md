@@ -2,3 +2,4 @@
 * [Operators](Operators)
 * [Template Syntax](Template-Syntax)
 * [Usage](Usage)
+* [Quickstart](Quickstart)
