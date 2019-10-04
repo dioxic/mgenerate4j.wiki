@@ -17,7 +17,7 @@ java -jar mgenerate.jar template.json
 
 ```java
 MongoClientSettings mcs = MongoClientSettings.builder()
-        .codecRegistry(TemplateCodec.getCodeRegistry())
+        .codecRegistry(MgenDocumentCodec.getCodeRegistry())
         .build();
 
 Template template = Template.from("c:\\tmp\\mongo.json");
