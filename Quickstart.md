@@ -1,0 +1,26 @@
+Assuming git and [Maven](https://maven.apache.org/) installed:
+
+```bash
+$ git clone https://github.com/dioxic/mgenerate4j.git
+$ mvn clean package
+$ java -jar mgenerate-core/target/mgenerate.jar template.json
+```
+
+To import as a maven dependency:
+
+```xml
+<dependency>
+    <groupId>uk.dioxic.mgenerate</groupId>
+    <artifactId>mgenerate-core</artifactId>
+    <version>0.0.5</version>
+</dependency>
+```
+
+To import as a gradle dependency:
+```groovy
+dependencies {
+    compile 'uk.dioxic.mgenerate:mgenerate-core:0.0.5'
+}
+```
+
+**Note:** precompiled executable jars are also available in [releases](https://github.com/dioxic/mgenerate4j/releases).
