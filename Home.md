@@ -11,6 +11,6 @@ The core syntax is largely the same as [mgeneratejs](https://github.com/ruecksti
 ## Navigation
 
 [Operators](Operators)  
+[Quickstart](Quickstart)  
 [Template Syntax](Template-Syntax)  
 [Usage](Usage)  
-[Quickstart](Quickstart)
