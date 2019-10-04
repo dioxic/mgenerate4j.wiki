@@ -23,4 +23,4 @@ dependencies {
 }
 ```
 
-**Note:** precompiled executable jars are also available in [releases](https://github.com/dioxic/mgenerate4j/releases).
+**Note:** You can download a precompiled executable jar [here](https://github.com/dioxic/mgenerate4j/releases/download/v0.0.5/mgenerate.jar).
