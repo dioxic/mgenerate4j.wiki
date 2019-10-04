@@ -6,8 +6,6 @@ It can be used as a standalone application or as a library and is also extendabl
  
 The core syntax is largely the same as [mgeneratejs](https://github.com/rueckstiess/mgeneratejs) by Thomas Rueckstiess.
 
-**To find out more, please check out the [mgenerate4j wiki][wiki].**
-
 ## Navigation
 
 [Operators](Operators)  
