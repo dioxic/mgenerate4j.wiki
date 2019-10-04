@@ -1,4 +1,39 @@
-You can create your own operators with ease.
+If the out-of-the-box operators don't meet your needs, you can create your own.
+
+## Setup
+
+mgenerate4j uses compile-time annotation processing so you will need to enable this.
+
+#### Maven
+```xml
+<build>
+    <plugins>
+        <plugin>
+            <groupId>org.apache.maven.plugins</groupId>
+            <artifactId>maven-compiler-plugin</artifactId>
+            <configuration>
+                <annotationProcessorPaths>
+                    <path>
+                        <groupId>uk.dioxic.mgenerate</groupId>
+                        <artifactId>mgenerate-apt</artifactId>
+                        <version>0.0.5</version>
+                    </path>
+                </annotationProcessorPaths>
+            </configuration>
+        </plugin>
+    </plugins>
+</build>
+```
+
+#### Gradle
+```groovy
+dependencies {
+    annotationProcessor 'uk.dioxic.mgenerate:mgenerate-apt:0.0.5'
+    compile 'uk.dioxic.mgenerate:mgenerate-core:0.0.5'
+}
+```
+
+## Creating an Operator
 
 Operator classes must:
 * implement the `Resolvable` interface or extend the `AbstractOperator` class
