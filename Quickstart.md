@@ -1,4 +1,4 @@
-Assuming git and [Maven](https://maven.apache.org/) installed:
+Assuming git and [Maven](https://maven.apache.org/) is installed:
 
 ```bash
 $ git clone https://github.com/dioxic/mgenerate4j.git
