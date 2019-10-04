@@ -3,7 +3,7 @@ Assuming git and [Maven](https://maven.apache.org/) is installed:
 ```bash
 $ git clone https://github.com/dioxic/mgenerate4j.git
 $ mvn clean package
-$ java -jar mgenerate-core/target/mgenerate.jar template.json
+$ java -jar mgenerate-core/target/mgenerate.jar example-template.json
 ```
 
 To import as a maven dependency:
