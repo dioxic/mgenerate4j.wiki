@@ -1,5 +1,5 @@
 * [Home](Home)
 * [Operators](Operators)
+* [Quickstart](Quickstart)
 * [Template Syntax](Template-Syntax)
 * [Usage](Usage)
-* [Quickstart](Quickstart)
