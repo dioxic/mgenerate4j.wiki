@@ -8,5 +8,5 @@ Returns a random UUID.
 ```
 #### Output
 ```json
-{ "uuid": { "$binary": { "base64": "LkYPJF2By38k2KfYBdwIhQ==", "subType": "03" } } }
+{ "uuid": { "$binary": { "base64": "LkYPJF2By38k2KfYBdwIhQ==", "subType": "04" } } }
 ```
