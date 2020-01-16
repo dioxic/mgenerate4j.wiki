@@ -9,17 +9,10 @@ Returns a random UUID.
 #### Template
 ```json
 { "uuid": "$uuid" }
+{ "stringUuid": { "$uuid": true } }
 ```
 #### Output
 ```json
 { "uuid": { "$binary": { "base64": "LkYPJF2By38k2KfYBdwIhQ==", "subType": "04" } } }
-```
-
-#### Template
-```json
-{ "uuid": { "$uuid": true } }
-```
-#### Output
-```json
-{ "uuid": "606340f0-fceb-419b-91c5-fdf192d08fad" }
+{ "stringUuid": "606340f0-fceb-419b-91c5-fdf192d08fad" }
 ```
