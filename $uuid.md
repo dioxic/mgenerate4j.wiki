@@ -2,7 +2,7 @@ Returns a random UUID.
 
 ### Options
 
-- `type` (optional) The data type of the UUID `BINARY` or `STRING`. Default `BINARY`.
+- `type` (optional) The data type of the UUID (`BINARY` or `STRING`). Default `BINARY`.
 
 ### Example
 
