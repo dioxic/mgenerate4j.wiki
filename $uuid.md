@@ -2,14 +2,14 @@ Returns a random UUID.
 
 ### Options
 
-- `asString` (optional) Return the uuid in a string representation if true
+- `type` (optional) The data type of the UUID `BINARY` or `STRING`. Default `BINARY`.
 
 ### Example
 
 #### Template
 ```json
 { "uuid": "$uuid" }
-{ "stringUuid": { "$uuid": true } }
+{ "stringUuid": { "$uuid": "STRING" } }
 ```
 #### Output
 ```json
