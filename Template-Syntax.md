@@ -3,8 +3,8 @@ The template must be valid [extended JSON](https://github.com/mongodb/specificat
 The following templates are equivalent:
 
 ```
-{"name": "$name"}
-{name: "$name"}
+{ "name": "$name" }
+{ name: "$name" }
 ```
 
 ## Operators
