@@ -52,6 +52,7 @@ of the `$array` operator to generate variable-length arrays.
     }
 }
 ```
+
 ##### Output
 ```json
 { "ip_addresses": ["166.182.72.83","127.94.56.191","236.79.131.157","94.66.121.242"] }
@@ -59,6 +60,27 @@ of the `$array` operator to generate variable-length arrays.
 { "ip_addresses": [] }
 { "ip_addresses": ["21.45.212.198"] }
 { "ip_addresses": ["199.209.162.241"] }
+```
+
+### Optionality
+
+All operators support optionality by overriding the `isNull` option and providing either a boolean value or a probability between 0 and 1. If this resolves to true, the operator is excluded from the result. There is also an [$optional]($optional) operator to support optionality for constant values.
+
+##### Template
+```json
+{ "nullValue1": { "$number": { "isNull": true } } }
+{ "nullValue2": { "$first": { "isNull": 1 } } }
+{ "optionalValue": { "$first": { "isNull": 0.5 } } }
+{ "includedValue1": { "$first": { "isNull": 0 } } }
+{ "includedValue2": { "$number": { "isNull": false } } }
+```
+##### Output
+```json
+{ }
+{ }
+{ "optionalValue": "Bob" }
+{ "includedValue1": "Alice" }
+{ "includedValue2": 2399829 }
 ```
 
 ## Placeholders
