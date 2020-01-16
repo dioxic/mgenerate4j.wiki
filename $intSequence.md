@@ -1,4 +1,4 @@
-Returns a sequence of integers.
+Returns a sequence of 32-bit integers.
 
 **Aliases:** `$seq`, `$intSeq`, `$sequence`, `$intSequence`
 
