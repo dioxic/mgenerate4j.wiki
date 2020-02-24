@@ -4,6 +4,7 @@ This is a full list of all the out-of-the-box operators. If you want to create y
 
 - [`$avg`]($avg): Calculates the average of the input array elements.
 - [`$array`]($array): Creates an array of values.
+- [`$bin`]($bin): Creates random binary data of a specified size.
 - [`$boolean`]($boolean): Creates a random boolean value.
 - [`$concat`]($concat): Merges multiple arrays into a single array.
 - [`$choose`]($choose): Chooses one element from an array of possible choices.
